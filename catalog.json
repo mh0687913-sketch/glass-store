@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T18:30:14Z",
+  "apps": [
+    {
+      "name": "WEB2APK Notification Tester",
+      "packageName": "com.web2apk.notificationtester",
+      "version": "1.0.0",
+      "screenshots": 7,
+      "updatedAt": "2026-12-15T11:59:33.870Z",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/icon.jpg",
+      "apkUrl": "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/app.apk",
+      "screenshotUrls": [
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/01.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/02.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/03.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/04.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/05.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/06.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/07.jpg"
+      ],
+      "publishedAt": "Tue Dec 15 18:30:10 GMT+06:30 2026"
+    }
+  ]
+}
