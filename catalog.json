@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T18:30:14Z",
+  "updatedAt": "2026-12-15T19:07:03Z",
   "apps": [
     {
       "name": "WEB2APK Notification Tester",
@@ -20,6 +20,25 @@
         "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.notificationtester\/1.0.0\/screenshots\/07.jpg"
       ],
       "publishedAt": "Tue Dec 15 18:30:10 GMT+06:30 2026"
+    },
+    {
+      "name": "WEB2APK V3 Pro",
+      "packageName": "com.web2apk.v3",
+      "version": "1.0.0",
+      "category": "Tools",
+      "description": "",
+      "screenshots": 4,
+      "updatedAt": "2026-12-15T12:36:34.281Z",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/icon.jpg",
+      "apkSizeBytes": 1314894,
+      "apkUrl": "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/app.apk",
+      "screenshotUrls": [
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/screenshots\/01.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/screenshots\/02.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/screenshots\/03.jpg",
+        "https:\/\/raw.githubusercontent.com\/mh0687913-sketch\/glass-store\/main\/releases\/com.web2apk.v3\/1.0.0\/screenshots\/04.jpg"
+      ],
+      "publishedAt": "Tue Dec 15 19:07:01 GMT+06:30 2026"
     }
   ]
 }
